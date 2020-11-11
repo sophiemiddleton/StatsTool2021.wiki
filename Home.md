@@ -53,6 +53,6 @@ The RPC class takes care of calculating the RPC background. In here there is a s
 
 This is an exotic channel - several spectra have been parameterized - we will try to look at our sensitivity to all.
 
-# Example command line:
+# Example command line
 
 ```python main.py --CEGen ../StatsTool_Data/Standard/GenCE.root --CEReco ../StatsTool_Data/Standard/RecoCE.root --DIOGen ../StatsTool_Data/Standard/GenDIO.root --DIOReco ../StatsTool_Data/RecoDIO.root --RPCintGen ../StatsTool_Data/GenRPC.root --RPCextGen ../StatsTool_Data/GenRPC.root --RPCintReco ../StatsTool_Data/RecoRPC.root --RPCextReco ../StatsTool_Data/RecoRPC.root```
