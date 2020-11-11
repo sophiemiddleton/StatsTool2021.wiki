@@ -31,7 +31,7 @@ The Histograms are then passed to the "functions" class.
 * Mu2ePosFunctions
 * Mu2eXFunctions
 
-These contain all the statistics functions and yield calculations for each process.
+These contain all the statistics functions and yield calculations for each process. There is currently a lot of overlap i.e. StatsFunctions. I want to make this a separate class.
 
 # Momentum Windows
 
